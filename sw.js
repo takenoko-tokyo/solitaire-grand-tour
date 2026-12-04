@@ -1,4 +1,4 @@
-const CACHE = 'sgt-offline-v11';
+const CACHE = 'sgt-offline-v12';
 const BASE = new URL('./', self.location.href);
 const HOME = new URL('index.html', BASE).href;
 const ASSETS = ['index.html','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png'].map(x=>new URL(x,BASE).href);
